@@ -70,22 +70,6 @@
 
 ---
 
-### 📊 Statistiques GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sacez53&show_icons=true&theme=tokyonight&locale=fr&hide_border=true&bg_color=0d1117" alt="Statistiques GitHub de Sacha" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sacez53&layout=compact&theme=tokyonight&locale=fr&hide_border=true&bg_color=0d1117" alt="Langages les plus utilisés" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=sacez53&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak Stats" />
-</div>
-
----
-
 ### 📫 Me contacter & Réseaux
 
 <p align="center">
